@@ -10,5 +10,6 @@
 - Sign and verify functions for signing and verification
 - Demo for revocation feature on credo-controller (@Tipu Singh)
 - Exploration of OTel for credebl (@Tipu Singh)
-- Any other topic.... 
+- No phone home - Anoncreds (@Sai)
+- Planning to discuss no phone home for bit string status list
 
