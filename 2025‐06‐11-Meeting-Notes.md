@@ -3,12 +3,14 @@
 - Krishna Waske
 - Tipu Singh
 - Rinkal Bhojani
+- Sai Ranjit
 
 # Meeting notes
 - PR reviews
 - coderabbitai for PR reviews
 - Sign and verify functions for signing and verification
 - Demo for revocation feature on credo-controller (@Tipu Singh)
+ - - Demo covered creating BSLC server and issuance part
 - Exploration of OTel for credebl (@Tipu Singh)
 - No phone home - Anoncreds (@Sai)
 - Planning to discuss no phone home for bit string status list
