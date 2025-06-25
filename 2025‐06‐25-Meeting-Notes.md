@@ -7,4 +7,5 @@
 
 # Meeting notes
 - PR reviews
-- 
+- oTel(Tipu)
+- Extending credebl(krishna)
