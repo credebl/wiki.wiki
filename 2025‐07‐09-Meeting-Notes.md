@@ -17,7 +17,7 @@
 
 # Status Updates
 
-- Tipu - OIDC4VC
+- Tipu - OIDC4VC integration is done in credo-cotroller. Testing is pending so feature is yet to be merged.
 - Krishna - Authentication update in controller
 - Single Sign-on
 
