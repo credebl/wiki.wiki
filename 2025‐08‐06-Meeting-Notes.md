@@ -16,4 +16,8 @@
   - Studio : https://github.com/credebl/studio
 
 # Meeting notes
-
+- Updates regarding test cases implementation from mentees
+- Review and updates on token management for credo-controller
+- Studio enhancements
+- OID4VC feature
+- Upcoming release date 
