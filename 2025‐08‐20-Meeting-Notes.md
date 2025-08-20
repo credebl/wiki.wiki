@@ -16,4 +16,8 @@
   - Studio : https://github.com/credebl/studio
 
 # Meeting notes
+ - PR reviews
+ - Highlighting release features (SSO, migration from astro to next.js, credo-controller updates)
+ - Updates on Mobile SDK refactoring (Sai Ranjit)
+
 
