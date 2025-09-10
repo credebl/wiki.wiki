@@ -17,6 +17,6 @@
 # Meeting notes
  - PR reviews
  - Discussion on new branching strategy
- - 
+ - Updates on OID4VC feature
 
 
